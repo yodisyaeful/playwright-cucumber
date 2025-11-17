@@ -1,0 +1,542 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "justifikasi-kebutuhan;save-as-draft-justifikasi-kebutuhan",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Save as Draft Justifikasi Kebutuhan",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am logged in",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:24"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5577714698,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (C:\\Users\\Kantor\\playwright\\playwright-cucumber\\node_modules\\@cucumber\\cucumber\\src\\time.ts:52:14)\n    at listOnTimeout (node:internal/timers:581:17)\n    at processTimers (node:internal/timers:519:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I click Buat Justifikasi button",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:45"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "Title Form will be displayed",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:49"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I input Judul Pengajuan",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:54"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "Judul Pengajuan will be filled",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:60"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I click Simpan Sebagai Draft button",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:65"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "I click Justifikasi Kebutuhan menu",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:70"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "Confirmation Dialog Exit will be displayed",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:74"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I click keluar dan simpan draft button",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:79"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "Justifikasi Kebutuhan list will be displayed",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:85"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 844553700
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "justifikasi-kebutuhan;cancel-justifikasi-kebutuhan",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Cancel Justifikasi Kebutuhan",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 16,
+            "name": "I am logged in",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4894478599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I click data Justifikasi Kebutuhan",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:90"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 59116499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "Title Form will be displayed",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:49"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 229062700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 19,
+            "name": "I click Batalkan Pengajuan button",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:94"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 431487099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "Confirmation Dialog Batalkan will be displayed",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:98"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12279298
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 21,
+            "name": "I click Batalkan button",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:103"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 174516699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "Notification Success will be displayed",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:107"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 354495099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 23,
+            "name": "I click OKE button",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:112"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 193902600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 24,
+            "name": "Justifikasi Kebutuhan list will be displayed",
+            "match": {
+              "location": "features\\step-definitions\\createJustifikasi.js:85"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 126424699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 727907699
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "justifikasi-kebutuhan",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Justifikasi Kebutuhan",
+    "tags": [],
+    "uri": "features\\createJustifikasi.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login;successful-login",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Successful login",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I navigate to the login page",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2417902098
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I enter valid credentials",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.js:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2387620899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should see the main page",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8707099
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 693898699
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;unsuccessful-login-with-invalid-nik",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Unsuccessful login with invalid NIK",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 9,
+            "name": "I navigate to the login page",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2041914498
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "I enter invalid NIK",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.js:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 602040699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "Login should fail",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.js:82"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 911441800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 750108000
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;unsuccessful-login-with-invalid-password",
+        "keyword": "Scenario",
+        "line": 13,
+        "name": "Unsuccessful login with invalid Password",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 14,
+            "name": "I navigate to the login page",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2044982398
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "I enter invalid Password",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.js:62"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 522690799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "Login should fail",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.js:82"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 911272398
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 647129099
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;unsuccessful-login-with-invalid-nik-and-password",
+        "keyword": "Scenario",
+        "line": 18,
+        "name": "Unsuccessful login with invalid NIK and Password",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 19,
+            "name": "I navigate to the login page",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2362402200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "I enter invalid NIK and Password",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.js:72"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 474364899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "Login should fail",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.js:82"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 919771100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 657701999
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login",
+    "tags": [],
+    "uri": "features\\login.feature"
+  }
+]
